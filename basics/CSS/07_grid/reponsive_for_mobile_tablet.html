@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reponsive</title>
+</head>
+<style>
+    body{
+        background-color:orange;
+       height: 100vh;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+    }
+    .responsive{
+      
+        padding: 20px;
+       
+        background-color: #fff;
+        max-width: 1200px;
+        min-width: 0px;
+     
+    }
+
+    @media( min-width: 500px){
+        body{
+               justify-content:center;
+       align-items: center;
+        }
+      .responsive{
+          background-color: #0d0c0c;
+          color: #fff;
+      }
+    }
+
+    @media( min-width:600px) and (max-width:1000px){
+        body{
+            background-color: #cb0b0b;
+               justify-content:center;
+       align-items: center;
+        }
+
+    }
+
+        
+    
+</style>
+<body>
+    <div class="responsive">
+        This div changes background color with screen size.
+    </div>
+
+
+</body>
+</html>

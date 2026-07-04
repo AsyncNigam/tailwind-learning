@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headings</title>
+
+    <style>
+
+        /*1. Universal selector */
+        *{
+            margin: 0;
+
+        
+            /* padding: 0; */
+            box-sizing: border-box;
+
+        }
+
+        /*2. Type selector */
+        p{
+            font-size: small;
+            /* margin:10px 23px 15px 20px ; */
+            margin: 6px;
+            padding: 2px 4px 3px 8px;
+        }
+
+        /* 3. Class selector */
+        .highlight{
+            color: rgb(172, 65, 85);
+            background-color: #c5c936;
+        }
+
+        /* 4.id selector */
+        #head{
+            background-color: #7b931a;
+        }
+
+        /* 5. attribute selector */
+        input[type="text"]{
+            border: 10px solid #e17510;
+        }
+
+        /* 6. desendent selector */
+        article p{
+            font-style: italic;
+            background-color: #532c2c;
+            color: aliceblue;
+        }
+
+        /* 7. child selector */
+        ul>li{
+            background-color: #531e7490;
+        }
+
+        /* 8. adjacent sibling selector */
+    img+p{
+           font-family:cursive;
+        }
+
+        /* 9. general sibling selector */
+        img~p{
+           font-size:large;
+        }
+
+        /* 10. pseudo class selctor  */
+        a:hover{
+            background-color:#f3afcc;
+            text-decoration: none;
+            margin: 10px;
+            padding: 20px;
+        }
+
+        /* 11. pseudo elemnt selector */
+        p::first-letter{
+            font-weight: bolder;
+            font-size: 30px;
+        }
+
+        /* 12. grouping of selectors */
+        h1,h4,p{
+           background-color: #a7c3df;
+        }
+
+    </style>
+</head>
+
+
+
+<body>
+<h1>hello world</h1>
+<header>
+<h4 id="head">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempora n rem. Nam, animi?</h4>
+</header>
+<h2>hello there</h6>
+<p>my name is paragrapgh</p>
+
+<a href="https://www.youtube.com/">go to udemy course</a>
+
+
+<img src="./professional_nigam.png.png"width="100px" alt="">
+
+<p class="highlight">Lorem ipsum dolor sit amet, consectetur adipisicing sdam voluptatum nam consequuntur tes aliquid aut molestias nisi tenetur delectus pariatur in voluptatibus ipsum?</p>
+
+<input type="text" placeholder="Enter your name">
+
+<article>
+    <p>
+        this is a desendent of article .
+    </p>
+    <p>
+        this is also an deductant so it also wil satisy the deductant selective .
+    </p>
+    <div>
+        <p>
+            even this is in div , it is still an desendent .
+        </p>
+    </div>
+</article>
+
+<ul>
+    <li>this is child of ul so it is colored</li>
+    <li>this is  child of ul so it is colored</li>
+  <ol>
+    <li> this is not child of direct ul it is a desendent so it is not colored</li>
+    <li>o m g</li>
+    <li>oh yaa</li>
+  </ol>
+
+</ul>
+
+<p> paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  paragrah  </p>
+
+</body>
+</html>

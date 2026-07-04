@@ -1,0 +1,61 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
+body,html{
+     background: linear-gradient(135deg,#f9057b,#c3a3e8,#3904f7);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+   
+}
+h1{
+    color: #6af2b5;
+   font-family: "Qwitcher Grypen", cursive;
+}
+p{
+    color: rgb(98, 50, 54);
+    font-family: cursive;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    height: 100%;
+}
+.content{
+    text-align: center;
+    width: 90%;
+}
+.nigam{
+    border-radius: 15000px;
+}
+form{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+input[type="email"]{
+    padding: 7px 20px;
+    width: 200px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    margin-bottom: 1rem;
+
+}
+button{
+  
+    padding: 0.5rem;
+border-radius: 7px;
+background-color: #1648ee;
+color: aliceblue;
+cursor:progress;
+ width: 100px;
+ box-shadow:0 41px 6px rgba(0, 0, 0, 0.1);
+   
+}
+button:hover{
+    background-color: #435fd9;
+    font-weight: bolder;
+  
+}
