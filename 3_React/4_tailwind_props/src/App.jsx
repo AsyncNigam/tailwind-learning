@@ -12,10 +12,11 @@ function App() {
    <h1 className="bg-green-400 p-4 rounded-xl mb-4">
       Hello world!
     </h1>
-   
+    
     </>
   )
 }
+
 
 
 export default App
